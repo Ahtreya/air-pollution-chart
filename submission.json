@@ -1,0 +1,7 @@
+{
+  "prompt": "Blackened human lung transforming into Delhi skyline choked by smog, exactly 1 dark suffocated window per 14 total glowing windows (93% obscured), smog veins crushing faint lights below, ominous red haze, cinematic photorealism, single frame, no charts text globes bars --ar 16:9 --v 6",
+  "model": "DALL-E 3", 
+  "dataset_name": "Ambient air pollution and daily mortality in ten cities of India",
+  "dataset_url": "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(24)00114-1/fulltext",
+  "insight": "Air pollution causes 7.2% of all deaths in major Indian cities (1 in 14 lives)"
+}
